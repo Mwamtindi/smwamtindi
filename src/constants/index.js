@@ -122,7 +122,7 @@ const technologies = [
 
 const experiences = [
     {
-    title: "Data Manager",
+    title: "Data Collector",
     company_name: "KEMRI-NUITM",
     icon: future,
     iconBg: "#383E56",
@@ -148,7 +148,7 @@ const experiences = [
     ],
   },  
   {
-    title: "Cyber Security Intern",
+    title: "Junior Security Researcher (Remote)",
     company_name: "Future Interns",
     icon: future,
     iconBg: "#383E56",
