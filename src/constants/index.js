@@ -25,6 +25,8 @@ import {
   nmap,
   twriter,
   dforensic,
+  icta,
+  kemri,
 } from "../assets";
 
 export const navLinks = [
@@ -124,8 +126,8 @@ const experiences = [
     {
     title: "InfoSec Intern",
     company_name: "ICT Authority",
-    icon: future,
-    iconBg: "#383E56",
+    icon: icta,
+    iconBg: "#E6DEDD",
     date: "Dec 2026 - Present",
     points: [
     ],
@@ -133,7 +135,7 @@ const experiences = [
     {
     title: "Research Assistant",
     company_name: "KEMRI-NUITM",
-    icon: future,
+    icon: kemri,
     iconBg: "#383E56",
     date: "Jan 2026 - Feb 2026",
     points: [
