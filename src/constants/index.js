@@ -122,7 +122,16 @@ const technologies = [
 
 const experiences = [
     {
-    title: "Data Collector",
+    title: "InfoSec Intern",
+    company_name: "ICT Authority",
+    icon: future,
+    iconBg: "#383E56",
+    date: "Dec 2026 - Present",
+    points: [
+    ],
+  },  
+    {
+    title: "Research Assistant",
     company_name: "KEMRI-NUITM",
     icon: future,
     iconBg: "#383E56",
