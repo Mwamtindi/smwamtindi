@@ -27,6 +27,8 @@ import meta from "./company/meta.png";
 import shopify from "./company/shopify.png";
 import sph from "./company/sph.png";
 import future from "./company/future.avif";
+import icta from "./company/icta.png"
+import kemri from "./company/kemri.png"
 
 
 // import sphf from "./sphf.png";
@@ -61,6 +63,8 @@ export {
   sph,
   future,
   shopify,
+  icta,
+  kemri,
   // sphf,
   // passchecker,
   // medicare,
